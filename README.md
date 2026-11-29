@@ -8,7 +8,7 @@
 
 - **[실제 웹앱 실행 (GitHub Pages)](https://sarah8467.github.io/2-4-1-DOHAE-UI-UX/bonus/)**
 - [Figma 디자인 및 프로토타입](https://www.figma.com/design/rq0MvgWytRuQBj48VWeAMF/DOHAE-%E2%80%94-Art-Travel-UI-UX-Prototype?node-id=1-17&t=r5RhgJSWkuEXPhju-1)
-- [Hotspot 연결 증빙](figma/화면흐름_Hotspot.png) · [HTML 소스](bonus/index.html) · [작업 로그](작업로그.md) · [코랩 세션 리포트](코랩세션리포트.md)
+- [Hotspot 연결 증빙](figma/hotspot-flow.png) · [HTML 소스](bonus/index.html) · [작업 로그](work-log.md) · [코랩 세션 리포트](https://github.com/sarah8467/2-4-1-DOHAE-UI-UX/blob/main/%E1%84%8F%E1%85%A9%E1%84%85%E1%85%A2%E1%86%B8%E1%84%89%E1%85%A6%E1%84%89%E1%85%A7%E1%86%AB%E1%84%85%E1%85%B5%E1%84%91%E1%85%A9%E1%84%90%E1%85%B3.md)
 
 ## 최종 디자인
 
@@ -33,6 +33,7 @@
 | 불필요한 슬라이드 번호 | 단색 덮기 실패 후 연못 이미지 복제 및 AI 활용 문구 추가 |
 | 팝업 디자인의 장식과 큰 제목 | 미니멀 디자인 및 제목 축소 |
 | GitHub 동시 업로드 실패 | 문서·폴더 단위 분할 업로드 |
+| 한글 파일 경로 404 및 PNG 손상 | 영문 경로 적용, 원본 이미지 재업로드, 공식 리포트 주소 반영 |
 
 ## 사용 도구 및 기술
 
@@ -42,15 +43,15 @@ ChatGPT(기획·프롬프트·코드), ChatGPT 이미지 생성(DALL-E), Figma(�
 
 ```text
 README.md
-작업로그.md
+work-log.md
 코랩세션리포트.md
 ui/01_HOME.png
 ui/02_DISCOVER.png
 ui/03_DETAIL.png
 ui/04_SAVE_POPUP.png
-figma/화면흐름_Hotspot.png
+figma/hotspot-flow.png
 bonus/index.html
-process/ (추가 제작 증빙)
+process/ (추가 제작 증빙, 등록 예정)
 ```
 
 ## 검증 및 한계
